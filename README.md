@@ -1,74 +1,22 @@
+# Hi, I’m Light.
 
-<div align="center">
+I’m a self-taught developer from Mongolia. I build desktop tools and web apps, experiment with AI agent systems, and help make technical material available in Mongolian.
 
-# Hi, I'm Light
+[Portfolio](https://lightdevs.web.app/) · [Email](mailto:hotaruhoshi24@gmail.com) · [Instagram](https://instagram.com/uuganaazero1)
 
-### Independent Software Developer
+## Selected work
 
-Web Applications · Desktop Software · AI Agent Systems
-
-Building practical software from Mongolia.
-
-[![Email](https://img.shields.io/badge/Gmail-18181B?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hotaruhoshi24@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instagram-18181B?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/uuganaazero1)
-
-</div>
-
----
-
-## About me
-
-I'm a self-taught developer from Mongolia with two
-years of independent learning and hands-on project experience.
-
-I build web applications, management systems, desktop
-utilities, and AI agent tools.
-
-I use Arch Linux as my primary development environment
-and integrate AI agents, tools, skills, and plugins into
-my development workflow.
-
-## Tech Stack
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=js,ts,python,rust,html,css)
-
-**Frameworks & Technologies**
-
-![Skills](https://skillicons.dev/icons?i=react,tailwind,tauri,flask,supabase,sqlite)
-
-**Development Environment**
-
-![Skills](https://skillicons.dev/icons?i=arch,linux,bash,git,github)
-
-## Selected Projects
-
-| Project | Description |
+| Project | What it does |
 | :--- | :--- |
-| [Gungoo](https://gungoo.org) | Mongolian digital comics platform with online reading, purchases, and a personal library. |
-| [VoltTray](https://github.com/ZERO1zx1/VoltTray_app) | Local-first battery monitoring desktop application for Windows and Linux. |
-| [AgentCore](https://github.com/ZERO1zx1/AgentCore) | Hybrid Python and TypeScript AI agent execution engine with MCP integration. |
-| [DevTrack](https://github.com/ZERO1zx1/devtrack) | Developer productivity, task management, and progress tracking dashboard. |
+| [VoltTray](https://github.com/ZERO1zx1/VoltTray_app) | Puts laptop and peripheral battery levels in one Windows or Linux tray popup. It reads device data without changing settings and keeps preferences local. [Releases](https://github.com/ZERO1zx1/VoltTray_app/releases) |
+| [AI Agents in Depth · Монгол](https://github.com/bojieli/ai-agent-book/tree/main/book-mn) | I translated the book and localized its diagrams into Mongolian. The contribution is [merged upstream](https://github.com/bojieli/ai-agent-book/pull/1157). |
+| [AgentCore](https://github.com/ZERO1zx1/AgentCore) | An experimental Python and TypeScript agent runtime that tracks budgets and resumes interrupted work from checkpoints. |
+| [Gungoo](https://gungoo.org/) | A Mongolian digital comics platform with online reading, purchases, and a personal library. |
 
-## Areas of Interest
+[DevTrack](https://github.com/ZERO1zx1/devtrack) is a smaller project for tracking development tasks and progress.
 
-- Full-stack web development
-- Dashboard and management systems
-- Cross-platform desktop applications
-- AI agents, MCP, skills and plugins
-- Linux and open-source software
-- Automation and developer tooling
+## How I work
 
-## Collaboration
+I build on Arch Linux and reach for Python, TypeScript, React, and Rust/Tauri depending on the project. I like starting with a small working version so I can see what needs to change before adding more.
 
-Open to remote development opportunities,
-project-based work, and long-term collaborations.
-
----
-
-<div align="center">
-
-**Always learning. Always building.**
-
-</div>
+Open to remote development work and open-source collaboration.
